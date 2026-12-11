@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if created later)
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# ignore file
+ignore1
